@@ -1,0 +1,145 @@
+body {
+    background-color: rgb(66, 93, 66);
+    font-family: 'Courier New', Courier, monospace;
+    color: white;
+    text-align: center;
+    margin: 30px;
+}
+
+h1 {
+    font-size: 50px;
+    margin: 0;
+}
+
+h3 {
+    font-size: 20px;
+}
+
+#cardDiv {
+    margin: 30px;
+}
+
+#streakDiv {
+    margin: 5px;
+}
+
+#remainingDeckDiv {
+    margin-bottom: 40px;
+}
+
+#messageInfo {
+    font-size: 15px;
+}
+
+
+
+#saveGameForm button:disabled,
+#higherButton:disabled,
+#lowerButton:disabled {
+    background-color: #777;
+    color: #ccc;
+    cursor: not-allowed;
+    transform: none;
+    opacity: 0.6;
+}
+
+#startButton {
+    background-color: #f5c542;
+    color: rgb(66, 93, 66);
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+#startButton:hover {
+    background-color: #ffda70;
+    transform: scale(1.05);
+}
+
+
+#higherButton {
+    background-color: #d03c34;
+    color: white;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 20px;
+    min-width: 100px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+#higherButton:hover {
+    background-color: #d45b54;
+    transform: scale(1.05);
+}
+
+
+#lowerButton {
+    background-color: #426cf5;
+    color: white;
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 20px;
+    min-width: 100px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+#lowerButton:hover {
+    background-color:  #6b8bf3;
+    transform: scale(1.05);
+}
+
+
+
+#saveGameDiv {
+    margin: 20px;
+}
+
+#playerNameInput {
+    font-family: inherit;
+    padding: 10px;
+}
+
+#saveGameForm button {
+    background-color: #f5c542;
+    color: rgb(66, 93, 66);
+    font-family: inherit;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+#saveGameForm button:hover {
+    background-color: #ffda70;
+    transform: scale(1.05);
+}
+
+
+
+#leaderboardDiv {
+    background-color: rgb(45, 68, 45);
+    border: 2px solid #f5c542;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    padding: 20px;
+    margin: 40px;
+    max-width: 300px;
+}
+
+#leaderboardDiv h2 {
+    color: #f5c542;
+    margin-bottom: 10px;
+}
+
+#leaderboardList {
+    padding-left: 30px;
+    text-align: left;
+}
+
+#leaderboardList li {
+    padding: 8px;
+    font-size: 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}

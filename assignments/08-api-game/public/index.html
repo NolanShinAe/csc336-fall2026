@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <script src="script.js" defer></script>
+        <link rel="stylesheet" href="style.css">
+        <title>Card Shark</title>
+    </head>
+    <body>
+        <h1>Card Shark</h1>
+        <h3>~ Will the next card be higher or lower? ~</h3>
+        
+        <div id="cardDiv">
+            <img id="currentCardImage" src="">
+        </div>
+
+        <div id="streakDiv">
+            Streak: <span id="streakValue">0</span>
+        </div>
+
+        <div id="remainingDeckDiv">
+            Cards Remaining: <span id="remainingDeckValue">52</span>
+        </div>
+
+        <div>
+            <p id="messageInfo">Press Start to Play!</p>
+        </div>
+
+        <div id="startGameDiv">
+            <button id="startButton">Start</button>
+        </div>
+
+        <div id="buttonElementDiv">
+            <button id="higherButton">Higher</button>
+            <button id="lowerButton">Lower</button>
+        </div>
+
+        <div id="saveGameDiv">
+            <form id="saveGameForm">
+                <input type="text" id="playerNameInput" placeholder="Enter your name..." required>
+                <button type="submit">Save Game</button>
+            </form>
+        </div>
+
+        <div id="leaderboardDiv">
+            <h2>~ Leaderboard ~</h2>
+            <p>Win, lose, or save to see...</p>
+            <ol id="leaderboardList"></ol>
+        </div>
+
+    </body>
+</html>
