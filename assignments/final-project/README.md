@@ -1,5 +1,5 @@
 # Global Meal Rater
-Render link: 
+Render link: https://christine-final-project.onrender.com/
 ## About
 The Global Meal Rater is a app that allows users to discover random meals from around the world and
 rate them on a scale of 1 to 5 stars. The app gets the random meal information from TheMealDB API.
